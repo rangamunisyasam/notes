@@ -17,7 +17,7 @@ done
 
 aws ec2 run-instances --image-id <ami-id> --instance-type <instance-type> --tag-specifications 'ResourceType=instance,Tags=[{Key=Name,Value=MyNewInstance}]' --query 'Instances[0].InstanceId' --output text
 
-aws ec2 run-instances --image-id ami-0220d79f3f480ecf5 --instance-type t3.micro --security-group-ids sg-076ec9ad23dab2b28 --tag-specifications "ResourceType=instance,Tags=[{Key=Name,Value=$instance}]" 
+aws ec2 run-instances --image-id ami-0eec78ea4cbaaf5bd --instance-type t3.micro --security-group-ids sg-076ec9ad23dab2b28 --tag-specifications "ResourceType=instance,Tags=[{Key=Name,Value=$instance}]" 
 
 i-01d7830788a10d3d3
 
